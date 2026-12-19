@@ -6,6 +6,10 @@ description: "A $64 Aruba 2930F with no power supply, brought back with a DIY Me
 summary: "Sixty-four dollars, no PSU, and one very long evening: multimeter to Mega-Fit to GVRP to a BeOS-descendant VM on a VLAN nobody statically defined."
 tags: ["homelab", "networking", "aruba", "gvrp", "haiku", "diy"]
 categories: ["homelab"]
+cover:
+  image: "images/03-meanwell-wired-megafit.jpg"
+  alt: "Mean Well RSP-200-48 with three leads screwed into the output terminals, feeding a 4-pin Mega-Fit plug"
+  relative: true
 ---
 
 I bought an HPE Aruba 2930F 8-port PoE+ (JL258A) off eBay for **$64**. The
